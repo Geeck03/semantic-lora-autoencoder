@@ -1,0 +1,22 @@
+# Receiver Configuration (Pi #2)
+
+transmission:
+  lora_freq: 915.0
+  lora_csma: True
+  timeout: 10.0
+  reassembly_timeout: 30.0
+
+decompression:
+  decoder_model: ../models/autoencoder/decoder.onnx
+  dequantization_scale: 1.0
+  output_height: 480
+  output_width: 640
+
+display:
+  enable_display: True
+  framerate: 30
+  window_title: "LoRA Video Stream"
+
+logging:
+  level: INFO
+  log_file: logs/receiver.log
